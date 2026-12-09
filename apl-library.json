@@ -1,20 +1,20 @@
 {
-  "name": "gigachat",
-  "package": "gigachat",
-  "version": "1.0.0",
-  "title": "مكتبة gigachat — مكتبة gigachat للغة APL للغة APL",
-  "description": "مكتبة gigachat للغة APL. كلمات عربية للغة APL تلف حزمة gigachat.",
-  "entry": "gigachat_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "gigachat"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "gigachat"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-gigachat"
+ "name": "gigachat",
+ "package": "gigachat",
+ "version": "1.0.0",
+ "title": "مكتبة gigachat للغة APL",
+ "description": "مكتبة gigachat للغة APL. كلمات عربية للغة APL تلف حزمة gigachat.",
+ "entry": "gigachat_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "gigachat"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "gigachat"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-gigachat"
 }
