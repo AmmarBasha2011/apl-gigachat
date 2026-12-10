@@ -3,7 +3,7 @@
  "package": "gigachat",
  "version": "1.0.0",
  "title": "مكتبة gigachat للغة APL",
- "description": "مكتبة gigachat للغة APL. كلمات عربية للغة APL تلف حزمة gigachat.",
+ "description": "استخدام GigaChat بأسماء عربية: إدارة المساعدين وإنشاء المهام غير المتزامنة.",
  "entry": "gigachat_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
